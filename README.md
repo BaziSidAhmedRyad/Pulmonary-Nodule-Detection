@@ -1,4 +1,4 @@
-# YOLOv11 Object Detection Pipeline
+# Object Detection Pipeline
 
 This repository contains a Jupyter Notebook for training and evaluating a YOLOv11 object detection model on a custom dataset.
 
